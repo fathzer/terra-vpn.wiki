@@ -1,5 +1,5 @@
 - [Home](home)
-- Dynamic-Domain ...
+- [Dynamic Domain Name System (DDNS) providers](Dynamic-Domain-Name-System-(DDNS)-providers)
   - [Afraid-DDNS](AFRAID-DDNS)
   - [Ovh-DDNS](OVH-DDNS)
-- [Virtual-Private-Network](Virtual-Private-Server-(VPS)-Providers)
+- [Virtual Private Server (VPS) providers](Virtual-Private-Server-(VPS)-Providers)
