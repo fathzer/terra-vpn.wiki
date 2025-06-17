@@ -1,6 +1,4 @@
-# Virtual Private Server (VPS) providers
-
-### Common configuration variables
+## Common configuration variables
 
 The following variables are common to all VPS providers:
 
@@ -10,12 +8,12 @@ The following variables are common to all VPS providers:
 
 All providers define default values for these variables. You can override in your json configuration file.
 
-## Comparison table (update 2025-06-17)
+## Comparison tables (update 2025-06-17)
 
 | Provider | Free outbound traffic (TBytes/month) | Price per hour | 
 | --- | --- | --- |
-| [DigitalOcean](#DigitalOcean) | 0.5 | $0.004 |
-| [Scaleway](#Scaleway) | unlimited | €0.0137 |
+| [DigitalOcean](DigitalOcean-VPS-provider) | 0.5 | $0.004 |
+| [Scaleway](Scaleway-VPS-provider) | unlimited | €0.0137 |
 
 The outbound traffic may depend on the instance type.
 
