@@ -31,6 +31,7 @@ Here is the [table of country codes](https://en.wikipedia.org/wiki/ISO_3166-1_al
 ## The ones that probably will be added in the future
 
 ### Vultr
+Very low prices with a lot of available countries.
 
 ### Hetzner
 Very low prices, but not a lot of countries proposed.
@@ -42,7 +43,8 @@ Very low prices, but not a lot of countries proposed.
 Obviously, they are the market leaders, but their IP traffic is really too expensive to host a VPN.
 
 ### OVH
-Really, as I (the owner of the project) am French, I was tempted to use french providers (with of course a large choice of countries to host the VPS). OVH is well known, but after one day trying to configure it with outdated documentation, I gave up.
+Really, as I (the owner of the project) am French, I was tempted to use french providers (with of course a large choice of countries to host the VPS). OVH is well known, but after one day trying to configure it with outdated documentation, I gave up.  
+I also discvered later that some of the IP allocated to server in foreign countries are French (I had the case in WAW1 zone).
 
 ### Linode
 Linode is known as a good provider, but they refused all credit cards (incredible but true).

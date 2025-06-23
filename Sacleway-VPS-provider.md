@@ -7,14 +7,14 @@ Their main advantage is the outbound traffic is free, with no limit.
 
 ```json
 {
-    "vps_zone": "pl-waw-1",
-    "vps_instance_type": "DEV1-S",
-    "vps_root_volume_size_gb": 10
+    "zone": "pl-waw-1",
+    "instance_type": "DEV1-S",
+    "root_volume_size_gb": 10
 }
 ```
 
 ### Configuration
 
-- scaleway_access_key: Your Scaleway access key
-- scaleway_secret_key: Your Scaleway secret key
-- scaleway_project_id: Your Scaleway project id
+- `access_key`: Your Scaleway access key
+- `secret_key`: Your Scaleway secret key
+- `project_id`: Your Scaleway project id

@@ -5,4 +5,5 @@
 - [Virtual Private Server (VPS) providers](Virtual-Private-Server-(VPS)-Providers)
   - [DigitalOcean](DigitalOcean-VPS-provider)
   - [Scaleway](Scaleway-VPS-provider)
+  - [Permanent](Permanent-VPS-provider)
   
