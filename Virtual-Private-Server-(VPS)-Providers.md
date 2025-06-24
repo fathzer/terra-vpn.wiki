@@ -10,17 +10,19 @@ All providers define default values for these variables. You can override in you
 
 ## Comparison tables (update 2025-06-17)
 
-| Provider | Free outbound traffic (TBytes/month) | Price per hour | 
+| Provider | Free outbound traffic (TBytes/month) | Price per hour |
 | --- | --- | --- |
 | [DigitalOcean](DigitalOcean-VPS-provider) | 0.5 | $0.004 |
 | [Scaleway](Scaleway-VPS-provider) | unlimited | €0.0137 |
+| [Vultr](Vultr-VPS-provider) | 0.5 | $0.005 |
 
 The outbound traffic may depend on the instance type.
 
-| Provider | Countries | 
+| Provider | Countries |
 | --- | --- |
-| [DigitalOcean](DigitalOcean-VPS-provider) |  au, ca, de, gb, in, nl, sg, uk, us| 
-| [Scaleway](Scaleway-VPS-provider) | fr, nl (1), pl | 
+| [DigitalOcean](DigitalOcean-VPS-provider) | au, ca, de, gb, in, nl, sg, uk, us |
+| [Scaleway](Scaleway-VPS-provider) | fr, nl (1), pl |
+| [Vultr](Vultr-VPS-provider) | br, ca, cl, de, es, fr, gb, il, in, jp, kr, mx, nl, pl, se, sg, us, za |
 
 (1) Netherlands datacenter delivers French IP addresses.
 
@@ -28,16 +30,8 @@ Here is the [table of country codes](https://en.wikipedia.org/wiki/ISO_3166-1_al
 
 **WARNING**: Cheapest instances could not be available in all zones.
 
-## The ones that probably will be added in the future
 
-### Vultr
-Very low prices with a lot of available countries.
-
-### Hetzner
-Very low prices, but not a lot of countries proposed.
-
-
-## The ones that could be in the list ... but were rejected.
+## The ones that could have been in the list ... but were rejected.
 
 ### Google Cloud and AWS
 Obviously, they are the market leaders, but their IP traffic is really too expensive to host a VPN.
@@ -45,10 +39,3 @@ Obviously, they are the market leaders, but their IP traffic is really too expen
 ### OVH
 Really, as I (the owner of the project) am French, I was tempted to use french providers (with of course a large choice of countries to host the VPS). OVH is well known, but after one day trying to configure it with outdated documentation, I gave up.  
 I also discvered later that some of the IP allocated to server in foreign countries are French (I had the case in WAW1 zone).
-
-### Linode
-Linode is known as a good provider, but they refused all credit cards (incredible but true).
-
-
-
-
