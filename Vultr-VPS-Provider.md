@@ -1,4 +1,13 @@
-An american provider, with a very large choice of countries to host the VPS, good prices, but documentation is not as good as expected (I found 2 hours how to deploy a market place application, the terraform plugin gives informations insconstistent with the documentation ... and nothing, even the ChatGPT advices worked).
+An American provider
+
+Pros:
+- A very large choice of countries to host the VPS
+- Good prices
+- Clean Web GUI
+
+Cons:
+- Documentation is not as good as expected (I spent two hours trying to deploy a market place application, the terraform plugin gives informations inconsistent with the documentation ... and nothing, even the ChatGPT advices worked). I finally found browsing their API with curl...
+- The cheapest instance is not available in all zones.
 
 ### Default values
 

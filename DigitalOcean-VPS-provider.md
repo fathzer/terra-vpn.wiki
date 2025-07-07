@@ -1,4 +1,12 @@
-An american provider, with a large choice of countries to host the VPS, good prices and a very good documentation.
+An American provider
+
+Pros:
+- A large choice of countries to host the VPS
+- Good prices
+- Very good documentation
+
+Cons:
+- The cheapest instance is not available in all zones.
 
 ### Default values
 

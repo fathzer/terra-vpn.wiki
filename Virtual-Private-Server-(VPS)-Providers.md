@@ -8,15 +8,15 @@ The following variables are common to all VPS providers:
 
 All providers define default values for these variables. You can override in your json configuration file.
 
-## Comparison tables (update 2025-06-17)
+## Comparison tables (update 2025-06-25)
 
 | Provider | Free outbound traffic (TBytes/month) | Price per hour |
 | --- | --- | --- |
 | [DigitalOcean](DigitalOcean-VPS-provider) | 0.5 | $0.004 |
-| [Scaleway](Scaleway-VPS-provider) | unlimited | €0.0137 |
+| [Scaleway](Scaleway-VPS-provider) | unlimited | €0.0046 |
 | [Vultr](Vultr-VPS-provider) | 0.5 | $0.005 |
 
-The outbound traffic may depend on the instance type.
+The outbound traffic may depend on the instance type and may be prorated to the hour.
 
 | Provider | Countries |
 | --- | --- |
