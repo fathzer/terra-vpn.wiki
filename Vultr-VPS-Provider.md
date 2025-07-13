@@ -13,7 +13,7 @@ Cons:
 
 ```json
 {
-    "zone": "ewr",
+    "region": "ewr",
     "instance_type": "vc2-1c-0.5gb",
 }
 ```
@@ -43,7 +43,7 @@ To reduce the risk of abuse, you should restrict the token to the IP from where 
 
 You need to upload your public SSH key to Vultr before deploying the VPS. You can do that using the `SSH keys` menu item beside your account name (top right corner) in the Vultr console.
 
-The default key name is `terra-vpn`.
+The default key name is `odvpn`.
 
 ### Configuration example
 

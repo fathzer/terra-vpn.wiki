@@ -12,7 +12,7 @@ Cons:
 
 ```json
 {
-    "zone": "sf03",
+    "region": "sf03",
     "instance_type": "s-1vcpu-512mb-10gb",
 }
 ```
@@ -37,7 +37,7 @@ To reduce the risk of abuse, you should restrict the token to the following perm
 
 You need to [upload your public SSH key to DigitalOcean](https://docs.digitalocean.com/platform/teams/how-to/upload-ssh-keys/) before deploying the VPS.
 
-The default key name is `terravpn`.
+The default key name is `odvpn`.
 
 ### Configuration example
 

@@ -12,7 +12,7 @@ Cons:
 
 ```json
 {
-    "zone": "pl-waw-2",
+    "region": "pl-waw-2",
     "instance_type": "STARDUST1-S",
     "root_volume_size_gb": 10
 }
