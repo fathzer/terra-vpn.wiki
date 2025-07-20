@@ -17,7 +17,6 @@ Cons:
     "instance_type": "vc2-1c-0.5gb",
 }
 ```
-*root_volume_size_gb* is not used by Vultr.
 
 The list of zones is available using their [API](https://www.vultr.com/api/#operation/get-zones).
 The call is a GET on https://api.vultr.com/v2/regions which must be authenticated with your API token (see below).
@@ -31,10 +30,10 @@ Warning: all instance types are not available in all zones.
 - `token`: Your Vultr API token
 
 You should first enable the API in your Vultr account and create a token.
-Both are reachable from any page of Vultr console, under the `API` menu item beside your account name (top right corner) in the Vultr console.
+Both are reachable from any page of Vultr console, under the `API` menu item beside your account name (top right corner).
 The documentation to create a token is available [here](https://docs.vultr.com/reference/api/create-personal-access-token/)
 
-To reduce the risk of abuse, you should restrict the token to the IP from where you will use the API.
+To reduce the risk of abuse, you should restrict the token to the IP from where you will use the API (Note: there is no way to restrict the token to a range of IPv6 addresses).
 
 
 #### SSH keys
