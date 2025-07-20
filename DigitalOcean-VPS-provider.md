@@ -12,11 +12,10 @@ Cons:
 
 ```json
 {
-    "region": "sf03",
+    "region": "sfo3",
     "instance_type": "s-1vcpu-512mb-10gb",
 }
 ```
-*root_volume_size_gb* is not used by DigitalOcean.
 
 ### Configuration
 
