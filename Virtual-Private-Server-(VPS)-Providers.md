@@ -35,7 +35,7 @@ Here is the [table of country codes](https://en.wikipedia.org/wiki/ISO_3166-1_al
 
 ## The ones that could have been in the list ... but were rejected.
 
-### Google Cloud and AWS
+### AWS, Azure and Google Cloud
 Obviously, they are the market leaders, but their IP traffic is really too expensive to host a VPN.
 
 ### OVH
