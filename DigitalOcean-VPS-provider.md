@@ -27,8 +27,13 @@ The documentation to create a token is available [here](https://docs.digitalocea
 
 To reduce the risk of abuse, you should restrict the token to the following permissions, using the custom scope option, to only allow the following actions:
 
-- Full access to `droplet` and `firewall`
-- Read access to `account` and `ssh_key`
+- Full access to `droplet`, `firewall` and `tag`
+- Read access to `account`, `actions`, `regions`, `sizes` and `ssh_key`
+
+The following permissions will be automatically proposed by the console, accept them:
+
+- `image:read`, `snapshot:read` and `vpc:read`
+
 
 #### SSH keys
 
